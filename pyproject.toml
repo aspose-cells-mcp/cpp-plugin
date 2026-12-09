@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adcs-cells-cpp-extractor"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Independent Aspose.Cells C++ extraction worker"
+dependencies = []
+
+[project.scripts]
+adcs-cells-cpp-extract = "adcs_cells_cpp.worker:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

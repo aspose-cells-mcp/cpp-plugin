@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "profile_id": "aspose.cells.cpp.retrieval",
+  "version": "1.0.0",
+  "product_id": "aspose.cells",
+  "language": "cpp",
+  "excluded_namespaces": [],
+  "rules": [
+    {
+      "rule_id": "spreadsheet-to-pdf",
+      "all_terms": [
+        "pdf"
+      ],
+      "preferred_symbols": [
+        "Aspose.Cells.Workbook.Save",
+        "Aspose.Cells.PdfSaveOptions"
+      ]
+    },
+    {
+      "rule_id": "formula-calculation",
+      "all_terms": [
+        "calculate",
+        "formula"
+      ],
+      "preferred_symbols": [
+        "Aspose.Cells.Workbook.CalculateFormula",
+        "Aspose.Cells.Cell.SetFormula"
+      ]
+    },
+    {
+      "rule_id": "cell-values",
+      "all_terms": [
+        "cell",
+        "value"
+      ],
+      "preferred_symbols": [
+        "Aspose.Cells.Cell.PutValue"
+      ]
+    },
+    {
+      "rule_id": "worksheet-range",
+      "all_terms": [
+        "range"
+      ],
+      "preferred_symbols": [
+        "Aspose.Cells.Cells.CreateRange"
+      ]
+    }
+  ]
+}

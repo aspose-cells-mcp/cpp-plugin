@@ -1,0 +1,10 @@
+image: python:3.12-slim
+
+stages: [test]
+
+plugin-tests:
+  stage: test
+  script:
+    - PYTHONPATH=src python -m unittest discover -s tests -v
+    - python -m pip install .
+    - python scripts/verify_installation.py

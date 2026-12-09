@@ -1,0 +1,12 @@
+{
+  "cell-putvalue": "aspose.cells/cell/putvalue",
+  "cell-setformula": "aspose.cells/cell/setformula",
+  "cells-createrange": "aspose.cells/cells/createrange",
+  "pdfsaveoptions": "aspose.cells/pdfsaveoptions",
+  "saveformat": "aspose.cells/saveformat",
+  "workbook-calculateformula": "aspose.cells/workbook/calculateformula",
+  "workbook-save": "aspose.cells/workbook/save",
+  "workbook-workbook": "aspose.cells/workbook/workbook",
+  "workbook": "aspose.cells/workbook",
+  "worksheet": "aspose.cells/worksheet"
+}
