@@ -71,6 +71,6 @@ Use a source checkout for engine integration. The wheel does not bundle `plugin.
 
 ## Development and license
 
-See [extraction notes](docs/extraction-notes.md) and [verification results](docs/verification.md). [GitHub Actions](.github/workflows/tests.yml) runs the regression suite and checks the installed package and console command on Python 3.12.
+See [extraction notes](docs/extraction-notes.md) and [full-source audit instructions](docs/source-preparation.md#optional-full-source-audit). [GitHub Actions](.github/workflows/tests.yml) runs the regression suite and checks the installed package and console command on Python 3.12.
 
 Licensed under [MIT](LICENSE), preserving Aspose Pty Ltd attribution. Downloaded documentation and examples retain their upstream terms and attribution.

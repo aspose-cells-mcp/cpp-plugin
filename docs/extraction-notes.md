@@ -15,7 +15,7 @@ Native signatures preserve `::`. Lookup identifiers use dots, as in `Aspose.Cell
 - Keep escaped template types such as `Vector<Style>` in API tables.
 - Exclude explicitly labeled foreign-language code blocks while preserving line numbers for overload parameters and remarks.
 
-See [the worker contract](worker-contract.md) for a runnable operator example and [verification results](verification.md) for the full-corpus audit.
+See [the worker contract](worker-contract.md) for a runnable operator example and [source preparation](source-preparation.md#optional-full-source-audit) for the full-corpus audit.
 
 ## Gist examples
 

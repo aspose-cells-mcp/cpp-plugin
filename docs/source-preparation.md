@@ -71,4 +71,4 @@ The [audit script](../scripts/audit_sources.py) reads plugin-local checkouts and
 .\.venv\Scripts\python.exe scripts/audit_sources.py --output artifacts/corpus-audit.json
 ```
 
-To validate response schemas, run the same command with the engine interpreter and append `--engine-schema`. The audit runs offline after cache preparation. See [verification results](verification.md) for the audited revisions and counts.
+To validate response schemas, run the same command with the engine interpreter and append `--engine-schema`. The audit runs offline after cache preparation. Review extraction failures, missing signatures and parser warnings. Compare counts only when the source revisions and Gist cache match.
