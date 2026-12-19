@@ -1,15 +1,35 @@
-# Cells C++ extraction
+# Extraction behavior
 
-The independent Python worker adapts the Words C++ parser and chunking contract to Aspose.Cells. Native signatures retain `::`; lookup names use dots. Foreign-language code examples are excluded. Gist shortcodes require the prepared offline cache; missing examples fail explicitly.
+## Scope and canonical citations
 
-Regression fixtures use real Cells Workbook, Worksheet, Cell, SaveFormat, PdfSaveOptions and range pages. Retrieval rules target PDF export, formulas, cell values and ranges. No Words mail merge or watermark APIs are registered.
+[The manifest](../plugin.json) selects `english/cpp` for both source repositories. The worker checks the product and language fields and rejects extracted pages whose layout does not identify C++. Discovery uses the caller's relative prefix, so pass the manifest value.
 
-Both upstream sources use english/cpp. Full-corpus extraction needs separately downloaded sources and prepared Gists. Publication and live retrieval additionally require configured engine stores. See verification.md for the audited revisions.
+Documentation citations use [docs.aspose.com/cells/cpp](https://docs.aspose.com/cells/cpp/) and API citations use [reference.aspose.com/cells/cpp](https://reference.aspose.com/cells/cpp/). Explicit heading IDs can identify sections within a page.
 
-## Cells-specific parsing
+## API symbols and code examples
 
-- Match native operator declarations to their source titles/link titles. Hugo paths such as operator_asm and operator_bool are URL slugs, not API names.
-- Preserve conversion operators, array typedef declarations, template members and destructors.
-- Exclude explicitly labelled foreign SDK examples from both documentation and API pages, preserving source line numbers for overload-local parameters and remarks.
-- Preserve escaped C++ template types such as Vector <Style> in API tables; these are not HTML style elements.
-- A source with no Gist shortcodes can complete preparation offline with an empty cache. Existing referenced examples still require valid cached content and revisions.
+Native signatures preserve `::`. Lookup identifiers use dots, as in `Aspose.Cells.Workbook.Save`. Overloads share a lookup name and retain distinct signatures. The extractor uses source declarations and keeps example code separate.
+
+- Resolve encoded paths such as `operator_bool` and `operator_asm` using the source title or link title.
+- Preserve conversion operators, array typedefs, template members and destructors.
+- Keep escaped template types such as `Vector<Style>` in API tables.
+- Exclude explicitly labeled foreign-language code blocks while preserving line numbers for overload parameters and remarks.
+
+See [the worker contract](worker-contract.md) for a runnable operator example and [verification results](verification.md) for the full-corpus audit.
+
+## Gist examples
+
+[Prepare the Gist cache](source-preparation.md#prepare-gist-examples) before extraction. The worker reads cached files offline and reports missing or corrupt referenced examples. Pages without Gist shortcodes need no downloads.
+
+## Retrieval profile
+
+The [retrieval profile](../retrieval-profile.json) has no excluded namespaces. Its four ranking rules prefer the following symbols when the listed terms match.
+
+| Terms | Preferred symbols |
+| --- | --- |
+| PDF | `Aspose.Cells.Workbook.Save`, `Aspose.Cells.PdfSaveOptions` |
+| calculate, formula | `Aspose.Cells.Workbook.CalculateFormula`, `Aspose.Cells.Cell.SetFormula` |
+| cell, value | `Aspose.Cells.Cell.PutValue` |
+| range | `Aspose.Cells.Cells.CreateRange` |
+
+See [engine integration](engine-integration.md#retrieval-serving) for profile reload and publication guidance.

@@ -39,7 +39,7 @@ The documentation audit reports 54 explicitly labelled foreign-language blocks e
 - Verified both `python -I -m adcs_cells_cpp.worker` and the installed `adcs-cells-cpp-extract` console entry point against an operator fixture.
 - Added installed-package verification to GitHub Actions and GitLab CI definitions. Hosted CI has not been run.
 
-Reproduce with the README source-preparation commands, then:
+Reproduce with the [source preparation commands](source-preparation.md), then:
 
 ```text
 python -m unittest discover -s tests -v
